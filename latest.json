@@ -1,11 +1,11 @@
 {
-  "version": "0.1.23",
-  "notes": "Добавили голосовой ввод в черновик сообщения. Запись начинается по нажатию на микрофон. Перед отправкой текст можно отредактировать.\r\n\r\nТеперь в чате можно попросить агента выполнить задачу в указанное время или повторять её с заданным интервалом. Расписания работают на компьютере, пока запущен Ranvik Agent.",
-  "pub_date": "2026-12-08T06:21:07Z",
+  "version": "0.1.24",
+  "notes": "Компактные кнопки входа, отступы иконки обновления и исправление видимости браузера при закрытии и переоткрытии рабочей области.",
+  "pub_date": "2026-12-08T07:27:42Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MHprUEFsN3p6VmZjTEI3eHF6b0cwMDcyVDRjL1VJSGdzKzBCWGM5bWQyckthOWYzdlpua3B1TDFLNUJxUUtSYTBPendjQnN1REpVQTQxM3Nmd1VQYndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzEwNjY0CWZpbGU6UmFudmlrLUFnZW50XzAuMS4yM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjIzCklQZVBJb0hsYzhvS2FadlE5Uk9JRHB4eUU2MjVubkVxVHNBUHVSN0o0Z0RKWWNzaXowTEQ4cFkyKy9TMUhlWW1HOEpLajljYmE2dlpGRzlVSmk3TkNBPT0K",
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.23/Ranvik-Agent_0.1.23_x64-setup.exe"
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.24/Ranvik-Agent_0.1.24_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDFBckNWQnB6L3RiN3R6ZHdNdmRqeUxHZTJsZ3VPakRrd2V6ZFNVVmRrUDh4VHBVL1J2TUlVNGZSRGI5NGx4UzVXTmZrbmtxUzJxa0NwemRxK1J3QkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE0NjE5CWZpbGU6UmFudmlrLUFnZW50XzAuMS4yNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjI0Ck5rMS84aWFrWU9YWXIxWTdRWHo4WWpnanZwRzdwenRxbkdaVVkxU2JjZG05UWVnRmh4R25WUzg1K2VxaEh6TkhCM3R1dXdSMnc4Ykc0WkpoWjlyd0F3PT0K"
     }
   }
 }
