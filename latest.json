@@ -1,15 +1,11 @@
 {
-  "version": "0.1.20",
-  "notes": "Исправлен скролл списка проектов и чатов: восстановлен фирменный стиль Ranvik вместо системной полосы со стрелками.",
-  "pub_date": "2026-12-07T18:40:50.199645Z",
+  "version": "0.1.23",
+  "notes": "Добавили голосовой ввод в черновик сообщения. Запись начинается по нажатию на микрофон. Перед отправкой текст можно отредактировать.\r\n\r\nТеперь в чате можно попросить агента выполнить задачу в указанное время или повторять её с заданным интервалом. Расписания работают на компьютере, пока запущен Ranvik Agent.",
+  "pub_date": "2026-12-08T06:21:07Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.20/Ranvik-Agent_0.1.20_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDZGVGQ0UHBrUjZ6SjhIQ2lhYytsQUFiUjBhSXRrakI0MG9aeEFvRXNMSjdqTHZPKzhnQ1FJbGE4MCs5U1k3VHVVT1pneTNoWlorbDIrelhkUTE2cWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY4NDc2CWZpbGU6UmFudmlrLUFnZW50XzAuMS4yMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjIwCnFzTDY4aWxqNmdCanRtQ000Z1paSXJxKzFTZ1doenFwRDc3QVJ0ZEhnWndpUTE0cUtnQ1Q1WFFjZlRtb3E4VzdIUzQ0TCtHSG4vUHpNOW1mZEJwTURBPT0K"
-    },
-    "darwin-aarch64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.20/Ranvik-Agent-0.1.20-macOS-Apple-Silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MHpuT05zTEx3TnVXZzVNOVd2bXRIQWI0RC9KK21JRkw5elFCU2V0Wkl0MlZ1cHV5YStMbTZaT01idzVzcTh0V21Mb29VUFBQUVF0TlRtNHI1RW00VUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjY4NDc3CWZpbGU6UmFudmlrLUFnZW50LTAuMS4yMC1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMjAKMGQ5aEZNNWc0Yk9HWGU2cU5iTnNkdVMxeDZIRDkyblhlZTRLRTBRYWxQSkQrQ1BVQ2lPZWRmNHBENm9wWnM5Z1B3T2I1eGMyVjlkQi9rZ0tZdCs2Q1E9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MHprUEFsN3p6VmZjTEI3eHF6b0cwMDcyVDRjL1VJSGdzKzBCWGM5bWQyckthOWYzdlpua3B1TDFLNUJxUUtSYTBPendjQnN1REpVQTQxM3Nmd1VQYndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzEwNjY0CWZpbGU6UmFudmlrLUFnZW50XzAuMS4yM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjIzCklQZVBJb0hsYzhvS2FadlE5Uk9JRHB4eUU2MjVubkVxVHNBUHVSN0o0Z0RKWWNzaXowTEQ4cFkyKy9TMUhlWW1HOEpLajljYmE2dlpGRzlVSmk3TkNBPT0K",
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.23/Ranvik-Agent_0.1.23_x64-setup.exe"
     }
   }
 }
