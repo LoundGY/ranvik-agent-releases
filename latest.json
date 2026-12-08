@@ -6,6 +6,10 @@
     "windows-x86_64": {
       "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.24/Ranvik-Agent_0.1.24_x64-setup.exe",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDFBckNWQnB6L3RiN3R6ZHdNdmRqeUxHZTJsZ3VPakRrd2V6ZFNVVmRrUDh4VHBVL1J2TUlVNGZSRGI5NGx4UzVXTmZrbmtxUzJxa0NwemRxK1J3QkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE0NjE5CWZpbGU6UmFudmlrLUFnZW50XzAuMS4yNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjI0Ck5rMS84aWFrWU9YWXIxWTdRWHo4WWpnanZwRzdwenRxbkdaVVkxU2JjZG05UWVnRmh4R25WUzg1K2VxaEh6TkhCM3R1dXdSMnc4Ykc0WkpoWjlyd0F3PT0K"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MCtSS0d2R2ZLNW1NYmNub25IRmZqZWVyTXpzZyswVFBhNnRjK2FUbFRxR25XU2pVZWFudU0zNThHUG5Jc3BFbTRmNUhiV3p6UFNxZGVnQmdrNEhxWGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU0OTY5CWZpbGU6UmFudmlrLUFnZW50LTAuMS4yNC1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMjQKLytMckE4TUZac2dkdlBHN3NldHBXeExqQ3daSFFlOHcvaEdvT21FdndtSmMxOFVoOWQ4c3kzTzBuNGFpdi8zTzEvaTZiQmwwRVFFMzk4bjF4dkF3QVE9PQo=",
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.24/Ranvik-Agent-0.1.24-macOS-Apple-Silicon.app.tar.gz"
     }
   }
 }
