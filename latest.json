@@ -1,15 +1,15 @@
 {
-  "version": "0.1.25",
-  "notes": "Закреплённые модели, поиск и фильтры по провайдерам. MiniMax M4 по умолчанию, сохранение выбранной модели и закреплений отдельно для каждого Ranvik ID.",
-  "pub_date": "2026-12-10T10:05:18Z",
+  "version": "0.1.26",
+  "notes": "Исправлена загрузка начала длинного разговора. Добавлены итоговый статус задания и суммарный расход по всем шагам и генерациям; незавершённые расчёты показываются отдельно. Цены не изменены.",
+  "pub_date": "2026-12-10T12:15:12Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.25/Ranvik-Agent_0.1.25_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MCtmeXNaemdZQ3k5S2t2TkZUSXVsQXJwbW4xN1NFb3JDMGFwZFFxTXNGVDFKZ05xVGFZb0Z0N2JqZ21Yb0Z4MjZSWk9rTlpNUTc5Z0JwbXRNblN5b2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODk2NzIwCWZpbGU6UmFudmlrLUFnZW50XzAuMS4yNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjI1CmJUYmVaQ1lzc2lMWVdHS0g3M29RZHV6NU05Y0lEZ09RTncwYUxLT2tPMGU4dzVadmRxU1hrd1BtSUFpNnVLQm93cldGUGRHK3hWZ0RyenE0dFpHcUNRPT0K"
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.26/Ranvik-Agent_0.1.26_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDZ1RmNQM1pVN1Q0eFc1UDdhSnRySXFGWHVYR2lqOStqd0MvZ09waUdqcUphY042YTNBUmZ4dERUZndXVm0rZUJHejlSVitjWENtS1pGWG44ZW1EZkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA0MzYzCWZpbGU6UmFudmlrLUFnZW50XzAuMS4yNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjI2ClNDTURhWDI4YW1OSUc3ZHFXT2hRM2lmU09uRTcwSEZCUS9yK2VCUjFOaGY3OGdhOEk5ZlFVcXJoQlNXVlEycVlmbncwL2F3cTBUMC8wVWlMNk0zREFnPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.25/Ranvik-Agent-0.1.25-macOS-Apple-Silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDRxSnhGSlpJWEtVekNLOU4xUjlMbllvem00TWpWKzM3cUxyT0t5RU43Kytjc2gwTkV6T2N1ZUNZcFNRSlFhS0NWYXIwS0xJYlZJOW9NODViRjlZMGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODk3MDY2CWZpbGU6UmFudmlrLUFnZW50LTAuMS4yNS1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMjUKOEpLbGp6WGxpbTJod25rN2VuaHZMMk5DMUpnMUxOMUpzQjQyZFAzNlgrOEFRTTNyNHNMeHROR2E4TnhsV2tSVkhkZFduaE9KRXBHWWc4TXNFSXQwQ0E9PQo="
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.26/Ranvik-Agent-0.1.26-macOS-Apple-Silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDZESDExcHc5cXR6OCtoUTl1WEJSU3lNVFMxQnZiWGFodnMxL3hFdmEwMTZqKzd5SWNHajB6YmlvOTdjZ0Y5MFFCY0FOZTJrcW5jYzZkNW4yU3pqd0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA0NjE4CWZpbGU6UmFudmlrLUFnZW50LTAuMS4yNi1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMjYKT3FBcEt6ZElJcjhJY0RQR2hDdWhtb0d3RENrd1AxQ09JcjRzeEFWV1U1ZGdxeCtydnlYMzUxS1hUSUZBS3pZUEZVMlkwOG5nV2NZa3R3QmVpcHJLQnc9PQo="
     }
   }
 }
