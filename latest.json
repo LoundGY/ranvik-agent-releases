@@ -1,15 +1,15 @@
 {
-  "version": "0.1.32",
-  "notes": "Включает изменения 0.1.31 и 0.1.32. Встроенный просмотр видео, аудио, CSV/TSV, XLSX, DOCX, PPTX (упрощённо), изображений, Markdown, JSON и кода с кнопками «Открыть в приложении» и «Показать в папке». Агент смотрит изображения и кадры видео напрямую — быстрее и дешевле. План показывается только для многошаговых задач. Генерация медиа не останавливается на лимите кэша 64 МБ. Если задача завершилась без итога, агент предлагает «Попросить итог». Заголовок «Проекты +» закреплён, браузер показывает свежие версии файлов, тестовая и обычная версии больше не разлогинивают друг друга. На сервисе: много запусков агента одновременно, автоповтор при перегрузке модели и Nano Banana 3 для изображений по тексту.",
-  "pub_date": "2026-12-11T22:38:05Z",
+  "version": "0.1.33",
+  "notes": "Агент больше не останавливается при ошибке генерации: он получает ошибку, может исправить параметры, выбрать другую модель или объяснить, что пошло не так, а расчёт завершается в фоне. Шаг больше не зависает в «выполняется» при обрыве сети или нечитаемом ответе сервиса: после короткого ожидания агент продолжает работу, а статус проверяется в фоне. В режиме «Полный доступ» повторная платная генерация после необъяснённого сбоя требует подтверждения. Если собственный шаг модели окончательно завершился ошибкой, в чате показывается понятная ошибка вместо тишины.",
+  "pub_date": "2026-12-12T08:18:04Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.32/Ranvik-Agent_0.1.32_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MHlTVjhDUzdnUnJ2dE5SckZHQ1habWFNVy93OWlxclNvYWNOMGppS2RidFpMaU9xMFAxMXR4UFkrcTBXMmNkMGNacnZrMDI5bE85YlBzeldCQkpBZFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDI3MDg4CWZpbGU6UmFudmlrLUFnZW50XzAuMS4zMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjMyCjN6R24rSmZYZjh1UXYzRmUveEFzOTVSUlJLUmZRd1pTaktNNTZDWWFhRkhCR2VtdVk1RjZpc2NHYkpkVU5QaXV0dkwwdmJ6c3NHSGE3Q2JQMEc4WEJ3PT0K"
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.33/Ranvik-Agent_0.1.33_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MHpOSFh4dktOUWZ3VmVVKzBZYzg3Wllsa0luTzhuSDJVUjZvQ2ZQdStmZXdPanpzNlVCQ3lZd2lPUWhVN3l3TGsyVWQ4ZDVyWDBFT0hleVVBYUtDOHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDYyODU5CWZpbGU6UmFudmlrLUFnZW50XzAuMS4zM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjMzClRRVWFqZ0wzVUJSL3pucjZSd05HdjMwZWJNTDNsd045ZTR4ejRLdHhGTmFkdUpSY0hSWURvQ1laRkNtNGlwQnZ3cnNQWm9CWnhDMDNFZ2dxYURrSkF3PT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.32/Ranvik-Agent-0.1.32-macOS-Apple-Silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDRLcnNtNVBheWgvaHByUjh0UnJPRElKaXRxb1g0YlpLZSt3aGZiYzBRQy96VEJuQWNmZTBZS3ZrQnZTWjJpaUp5UmZWMnRIWTdRSW1DeUV5WkZYa0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDI3Njg3CWZpbGU6UmFudmlrLUFnZW50LTAuMS4zMi1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMzIKMlhBRDZRRjZJelJ6V1A1ZTY1RkZwR0FXd2Fzd29vVEdYdzE5Zzd1ZWtEN2FaWncvSXNmUnR1eWdJK2lvRnRNN1BGMHdCbDl1N290aGQxUEtpeEFsQUE9PQo="
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.33/Ranvik-Agent-0.1.33-macOS-Apple-Silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MC9NelhIdGcyZ2pVaDRlejltRkk2ZytOMmxScGdtUnVCcFBkWmtxVnZjWXBldVVVS0d0MlhValFsU1VUdWdBd1gxZE9jWnpvTlVrd0lybnBCMFgyandRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDYzMTY0CWZpbGU6UmFudmlrLUFnZW50LTAuMS4zMy1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMzMKL1hpaFpXNHlHa3Q1ZUdMSzNzSTV1ajhGZmx6UGk2cW82b1hWNk9BRGpPM1l3RGl1cStaUHlLQW0zYzhpc1ZtOHJtZWdjaFA5bCtMTGV3bmtxelpLQlE9PQo="
     }
   }
 }
