@@ -1,15 +1,15 @@
 {
-  "version": "0.1.34",
-  "notes": "Агент может поручать части задачи субагентам, выполнять несколько инструментов одновременно и работать с другими чатами; перед запуском ещё не начатого чата агента запрашивается подтверждение. В режиме «Полный доступ» генерация медиа больше не требует отдельного подтверждения, а после двух неудачных платных генераций одного типа этот тип останавливается. Сначала используются бесплатные материалы, черновые файлы не получают карточек, добавлен встроенный навык видеомонтажа. Карточка подтверждения теперь внизу чата, появились витрина результатов и контекстные меню. Список импорта истории показывает только очищенные названия чатов.",
-  "pub_date": "2026-12-12T12:45:35Z",
+  "version": "0.1.35",
+  "notes": "Задачу, последний шаг которой был отклонён до запуска модели (без списания), можно продолжить кнопкой «Продолжить задачу»; заменённый шаг больше не останавливает задачу, а неудачный шаг, по которому ещё завершается расчёт, не считается выполняющейся задачей. Автопрокрутка чата больше не отключается после прокрутки колесом вниз у конца чата или после щелчка, а при подгрузке старой истории во время прокрутки вверх просматриваемое сообщение остаётся на месте. Отмена задачи больше не зацикливается при ответе 403.",
+  "pub_date": "2026-12-13T09:31:18Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.34/Ranvik-Agent_0.1.34_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDUydnpQN0dKQlBxMjMwWWhWNE03Slh0VlFYRC9XbG1ZMXpUemp2dHMwY29oUGhaRnlFaEE5Y1VrWFh3R2FNR0VOY2IxZHZVK29ScmI3YnpmaURNNGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc5MTEzCWZpbGU6UmFudmlrLUFnZW50XzAuMS4zNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjM0Cld4M1BCT2VWSzBpdUFZVGZSdjkySjRzTEtDMUY4Y0VoVnpGcldNT3AvSXJvNmczTUZVNGppanNRTDcvUVZYd01YeUIzQmpsV1ZFYVIvbGVIL2tCOUNBPT0K"
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.35/Ranvik-Agent_0.1.35_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDBGNklQM3FkdzFQdUxEdWVYRUN3TmdlaUZ2WjJXMHowYkh6cVJnSGF1ZzNZM2NCZnF6TXpMcFZSZVFoSzlDdm9nVHdUa3R0WW5Ca3hkZ2R3M2NZRVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTUzOTU5CWZpbGU6UmFudmlrLUFnZW50XzAuMS4zNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjM1Cmo4S1dxTzFVeVg1RC91R2pRUHpPczZBTksvSHZaRXpDY0hIYWd2VzZ6QVZDVklrRWJzZUlaNGs4UUE0R2FNZW5OV0g0RVgvN3FSVnJENU1hVVliaENBPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.34/Ranvik-Agent-0.1.34-macOS-Apple-Silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDAyVDFZSmxLbWUwS2UvZkRvRTg0eVRndWxGem1Nc2Frd3VNbWExV2g2Q0xFVW5PS0EvSVAwNHZBdEpJbU1TNEpycG1tMnNUOXlTeHF3Zk5DR1MxbUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc5MzE5CWZpbGU6UmFudmlrLUFnZW50LTAuMS4zNC1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMzQKT3ZrSzMrd3IyOVoyeFBsUXVDZk9pdWhXbExrdEI4Wjk4MWVxenlQblp0K2RRVFNtY01RNWFNOWxkcHlmNDBZbjJLVU8xNlUvdzdsRWdiYTBnVlNYRHc9PQo="
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.35/Ranvik-Agent-0.1.35-macOS-Apple-Silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDdJTnV1NXNtS0k4TzFLUGNQM1R2bWl5Tys0WmdJa1VUOE5BQ3NER0cybEE0d0ZmT2dib0drK211ZllBNS9uYmhMTHdIREdUdEJyZ3RPdEtZWWhxcWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTU0MDM2CWZpbGU6UmFudmlrLUFnZW50LTAuMS4zNS1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMzUKQ255U2I5MFJueE5Ba3k0WktmWlBIS2s2WEFsRFFMSG1CU1EzN09jTEg0ZFJxc1lISTB4TnZsclFDMktFUmFDWWxTMGFobGZ5blBzTjkxWEIrcEluQkE9PQo="
     }
   }
 }
