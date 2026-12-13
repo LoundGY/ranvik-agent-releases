@@ -1,15 +1,15 @@
 {
-  "version": "0.1.37",
-  "notes": "Теперь файлы можно перетаскивать на всю область чата. Агент сам готовит изображения для модели, ищет нужные строки в таблицах и повторно открывает вложения по мере необходимости. Исправили чтение истории и отображение ошибок, учли расходы подагентов в итоге задачи.",
-  "pub_date": "2026-12-13T18:43:42Z",
+  "version": "0.1.38",
+  "notes": "В длинных задачах агент учитывает размер контекста выбранной модели, сохраняет текущий план и может найти детали в ранних сообщениях. Индикатор рядом с выбором модели показывает, сколько контекста занял последний запрос.",
+  "pub_date": "2026-12-13T19:28:27Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.37/Ranvik-Agent_0.1.37_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDNuUzVWMXZId2NTNE80MXgwS1RlbUMwV29xTElsVGorMjhCUktPRWJWUFptR1VvaDBGb2w1b3ZmcVoxU090cXFzT3lkUitDZGUrMEVHOGE0bUpzdVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTg3MjQ2CWZpbGU6UmFudmlrLUFnZW50XzAuMS4zN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjM3CnVqU2wyUVo4ZnBDVU1mbHFTRmt3WUo3c1Z6b2UyMGhtM0phMzFrdllQSkNVdXFGb3k4SDdzV1ZPOFlTL3FDckdJcWhDTnlDSGY4elUrVm1FNEtoaUJRPT0K"
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.38/Ranvik-Agent_0.1.38_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDE0Uyt2S05QaEYxd0VGL2JIZi9vdWJXRnFJY0F0ak9yQm5Qcm5wV2lrL0N4NVBQd05tV1IzOG8wQkY3ZzhYcXlrSDY2MDkySDFnNjdaTE40QnpJS3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTg5Njk1CWZpbGU6UmFudmlrLUFnZW50XzAuMS4zOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjM4CnhhRGRTZVZxOFkvOFJMbFcyZERyVlJzMjZPYTg3d0ZmTVZ1V2pMUnVNSDNHc2E5TFpWS1UrdTI5R1ptQ1NidjFPUjkxczVld3dZU2xTN0FxZ2NIbUJRPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.37/Ranvik-Agent-0.1.37-macOS-Apple-Silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDNiWmtYN1pDVE9ybmdMNmFVcFNvNmZnTnZTSWgralY1SmhMYmhNK29lWmF1MzRTMGZFUENOQ2tpVFVCNnVPWGtlVjdyS2xGdittS25RK2gzTktJdFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTg3MzEwCWZpbGU6UmFudmlrLUFnZW50LTAuMS4zNy1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMzcKQi81amlVa2NMdHVRcHUxSHpZRmY2UVBIeHZFdkxVSmtkcUJLY1NQVzUxaUdOUGxGcDQvTkRNbDIrdG1Ca2kvY0VadUowWTAyNHp1WnRqTWpVV1BEQmc9PQo="
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.38/Ranvik-Agent-0.1.38-macOS-Apple-Silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MC9WK0JVQVUzYXp1NG5iR3o3Y2pNU2hXZjIxS0ZZeW9XeEVlSTZZbVV3ZkV6TTNhVGNWcDNpMGRXNmJQMW5aUVhtMlhxd091eWFyYkJpVWxWbllKUmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTg5Njc1CWZpbGU6UmFudmlrLUFnZW50LTAuMS4zOC1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMzgKTklUVWN0cXpMSVk1NVlhbXVMYnRaUnZVYWQzUHIrYXdSd09rRWJPYUVmV3NEUkxzaFJiRko3SHBJOXo5aU8yVUhjSHBxQm5EY1ZObVlSUDdBdXlyRGc9PQo="
     }
   }
 }
