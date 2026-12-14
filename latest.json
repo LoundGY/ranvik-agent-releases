@@ -1,15 +1,15 @@
 {
-  "version": "0.1.40",
-  "notes": "В проектах Git появилась текущая ветка, поиск по локальным веткам и копирование имени. В расширениях добавлены рекомендации GitHub, Figma, Gmail и Google Drive. Улучшили открытие локальных HTML-файлов на Mac и уточнили сообщения об ошибках предпросмотра.",
-  "pub_date": "2026-12-13T20:54:19Z",
+  "version": "0.1.41",
+  "notes": "При временной потере сети Ranvik Agent сохраняет вход, если запрос на продление сессии ещё не был отправлен. После восстановления связи приложение повторит попытку.",
+  "pub_date": "2026-12-14T07:15:08Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.40/Ranvik-Agent_0.1.40_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDlxdlRwajR5THlyOTNxdG1wL0w5REtNL3kyc05wZEFhaG5uQVJaTUdQOG1WTzFSc3hNT2IyNjM5MmFvK0NQTEhzd2VKdXdTQkFlbDRIcU43bXZvZVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk1MjE5CWZpbGU6UmFudmlrLUFnZW50XzAuMS40MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjQwCk51VWhOUCtSNHpDdllrc21SNjJDdkptZ3BvOWZTS1Z2SlhLd3ZQMlYrTCtLZXM4aFVWSUxVYjNrTmRyVkdqSlVha043MnRnYnZzemJpMERkTG9VaUJ3PT0K"
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.41/Ranvik-Agent_0.1.41_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MHpsajdsWTFmSEJWdjBIcC90RVBQZTBhQzU1dFo5ZlJtVVlkUU9CYTFaMHplRGN2MnkvRExxYk4xVjdDbU5ub2MwOWpVOGRPNXFoSXJ4ZkRVMXUvc2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjMyNDQ2CWZpbGU6UmFudmlrLUFnZW50XzAuMS40MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjQxClhLMm4ydHdOZG9lUjNEV25rR3ZxTmJnanJtalg5MVRKWHNWdms4NC9GQllaZ3VHbnQ1RG91a1Q1bWE5Y2ltWkM4WnlsaFhMS0J4Q0NMazFKVXR0R0FBPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.40/Ranvik-Agent-0.1.40-macOS-Apple-Silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDVzUVJwbDR5ajFscURWZGNZUWo3clhYVXBtWEVCYlcvaUt2UjJMRFpyNmFzUXROQjlrdld6WFlHRE5pUGsrR0hpYzQ2RC9RQWVza1pYNFBWZThDQUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk0OTEyCWZpbGU6UmFudmlrLUFnZW50LTAuMS40MC1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNDAKTXhPRHN3WUo1NmlYcHVjRFFuRDdoUGF5M0hESk1LOU1pREFPVTdNdEluSC92UHRHRG1lai9PUTM4K2EvcVIzMEdZbFBRMkFqTkZUenpzUTQydnRRQUE9PQo="
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.41/Ranvik-Agent-0.1.41-macOS-Apple-Silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MHo3WTJzdzhLdWRYb3NMVnpIUStZYWdWVWtwKzdJSm9zVkU5ZTZRRHNkSm9JenFGZm80NEVsU2g5Q2ZFNFRpOTVtSUxydktKVndVMFdpK3hqUWxCOUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjMyNDU5CWZpbGU6UmFudmlrLUFnZW50LTAuMS40MS1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNDEKZGxSMnpMczI5NkVOcjI3SkU1Szg5bGsvSG9pcmM5RmxMZzNLeWhvcDhGeFl5WWFSaUZYSlI5U1Y2TE1PSi82a0NnT3pjeDd5d3pLbk5TZXFrZWlyRHc9PQo="
     }
   }
 }
