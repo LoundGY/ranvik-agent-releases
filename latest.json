@@ -1,15 +1,15 @@
 {
-  "version": "0.1.43",
-  "notes": "Агент находит установленные Git, GitHub CLI и Yandex Cloud CLI и учитывает уже подключённые MCP. Для GitHub добавлены списки публичных PR и задач, для Яндекс Директа — объявления кампании, для Метрики — сводка посещаемости. В каталоге уточнили способы работы с Figma.",
-  "pub_date": "2026-12-15T08:31:23Z",
+  "version": "0.1.44",
+  "notes": "Теперь можно менять ширину встроенного браузера и разворачивать его на всю рабочую область. Поле сообщения остаётся внизу, а переписку можно раскрыть. В разделе «Расширения» обновили карточки и добавили рекомендации для новых пользователей. На Mac изменили закрытие и повторное открытие окна через Dock.",
+  "pub_date": "2026-12-15T21:25:38Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.43/Ranvik-Agent_0.1.43_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDM5c1J1RTJGTzJUMnlvb1cxU0ZvUndHMG10N01VaE1hcnI2TzhlK3VuV1ZOL0N5WG8zTWJZOG1Scjg1ZVM3VGMrNWVDQlA2VVB2N2I1SFdTRXNvU1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzIzNDQ3CWZpbGU6UmFudmlrLUFnZW50XzAuMS40M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjQzCktYZXRGcVVBZndBV1JqQmhBKy9jZWtaSFN4MnhpRGhJUUJxSHA2T0VKb21BVm1jdHM3ajlZTmtEQUZtdE0xZ3IzbDNwQzM2dmNwL3A3STVkTVNjaUFRPT0K"
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.44/Ranvik-Agent_0.1.44_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDZLeEw1OEtDdWVqTFFvZUNUbEJ3dEJtOFFjdDZSeDE1alRGRzNuVkZ4dzJFWHFpQi9CN2ZaYWwzMEY2cUwrT0xjVDFFNEQ1SE41LzRFYUo4NUdQYXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY5Nzg1CWZpbGU6UmFudmlrLUFnZW50XzAuMS40NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjQ0CjQxU3hUbUo3NmlIeEZPZ1grUG9zTHlaMXo0ekU4TUQrRFJldDk4N2xYeGxWck1qOENEWXZ6RzI5Zk9DLzMvNkcvZjlUTS95T01vWUxYV3ZkVG12WUFnPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.43/Ranvik-Agent-0.1.43-macOS-Apple-Silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDhNR09BbHg5NTdLVTkyc2o5QlpPV2k3c3JqV0F0YmFTK0h1NDl4clltZUY3ckdoV2E2ajUrUE96YUN1SWlKbWIxeEtqT0Juc1cvTC9oZWhYSGw3aGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzIzMjY5CWZpbGU6UmFudmlrLUFnZW50LTAuMS40My1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNDMKQ2pkOVpVUUNGQlVzU2pEcnBBV1JkVWlab3VWVngxL200V3QwT1I2dzJneXY3QTNvM0ZWRUpIZ1FHN0ZYZlVTblVHYWdHeXlwVUN0akVkckQ3b0N1RGc9PQo="
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.44/Ranvik-Agent-0.1.44-macOS-Apple-Silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MHpDNk1OeGZ4bWhUYWRhSTgyVmJ6SjNZN2ZDSTJkNGIxcXlFRCtUYUV6UG14SGJDdm5RVFFrZzFkYW8wSFFxazY4UTcyMzQ3cWF5WHgycWhOVkUrT2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY5ODAzCWZpbGU6UmFudmlrLUFnZW50LTAuMS40NC1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNDQKS0RrMHpnMDMyZWtMZ0haQ2JrZmtlYTBkUERqZDRaUHhwZkJqeGd2Y3F6b09rUGM3RVRvazlZVm4xL1lPazA0MVJHUDZaRDRwWnpCWWpMQmhjZFJmQnc9PQo="
     }
   }
 }
