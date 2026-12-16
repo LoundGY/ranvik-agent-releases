@@ -1,15 +1,15 @@
 {
-  "version": "0.1.44",
-  "notes": "Теперь можно менять ширину встроенного браузера и разворачивать его на всю рабочую область. Поле сообщения остаётся внизу, а переписку можно раскрыть. В разделе «Расширения» обновили карточки и добавили рекомендации для новых пользователей. На Mac изменили закрытие и повторное открытие окна через Dock.",
-  "pub_date": "2026-12-15T21:25:38Z",
+  "version": "0.1.45",
+  "notes": "Если сервис ограничил частоту запросов, кнопка «Повторить шаг» возобновит задачу после подтверждённого отказа до запуска модели. Если расход ещё уточняется и повтор не подтверждён, «Продолжить в чате» подготовит черновик. Вы сами решаете, когда отправить новый запрос.",
+  "pub_date": "2026-12-16T17:10:49Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.44/Ranvik-Agent_0.1.44_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDZLeEw1OEtDdWVqTFFvZUNUbEJ3dEJtOFFjdDZSeDE1alRGRzNuVkZ4dzJFWHFpQi9CN2ZaYWwzMEY2cUwrT0xjVDFFNEQ1SE41LzRFYUo4NUdQYXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY5Nzg1CWZpbGU6UmFudmlrLUFnZW50XzAuMS40NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjQ0CjQxU3hUbUo3NmlIeEZPZ1grUG9zTHlaMXo0ekU4TUQrRFJldDk4N2xYeGxWck1qOENEWXZ6RzI5Zk9DLzMvNkcvZjlUTS95T01vWUxYV3ZkVG12WUFnPT0K"
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.45/Ranvik-Agent_0.1.45_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDZGcStTZlJkZGYrSEhNb2htSmd0TVpoa0FuQ0t1RUJyWTB3RkxJbHVEWk9ra1RJcnNRbEpNYm9KOENvbi83L0xuZXZNaktycVhjSFNZNEh0OGhxWHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQwODkyCWZpbGU6UmFudmlrLUFnZW50XzAuMS40NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjQ1CmhZU0krQ20vMjI2QUQ2MGp6d05wR21JelhaeW9wa2pvRTdoTCt2WENKQnZUeVFobmF2UDVMQysvQjFhMS96ZXMwR3NMSk1wVHRreWZ6MHFjZHJkd0R3PT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.44/Ranvik-Agent-0.1.44-macOS-Apple-Silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MHpDNk1OeGZ4bWhUYWRhSTgyVmJ6SjNZN2ZDSTJkNGIxcXlFRCtUYUV6UG14SGJDdm5RVFFrZzFkYW8wSFFxazY4UTcyMzQ3cWF5WHgycWhOVkUrT2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY5ODAzCWZpbGU6UmFudmlrLUFnZW50LTAuMS40NC1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNDQKS0RrMHpnMDMyZWtMZ0haQ2JrZmtlYTBkUERqZDRaUHhwZkJqeGd2Y3F6b09rUGM3RVRvazlZVm4xL1lPazA0MVJHUDZaRDRwWnpCWWpMQmhjZFJmQnc9PQo="
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.45/Ranvik-Agent-0.1.45-macOS-Apple-Silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MC9lU2phNURLTjE0QmtITUNlMnVrY0o4V2ZGeDJGU3J2NFMwbkN4ek43Q055UDNYTzE3RFd3TGxka3B2Vit6UTU0d3VqaEd5RWpnQWVZT09JanllSFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQwOTIwCWZpbGU6UmFudmlrLUFnZW50LTAuMS40NS1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNDUKaysyRjR6N0NaRlM1c3ZiemhqOTdiM1dGcU1BTkRQRHR6aTlycG9uTklkQUlGS0ZQL3NHWURvakxsNy9mcTQ0TXo0QlRvaWNIN2NrcHFxbm5ROXpSQlE9PQo="
     }
   }
 }
