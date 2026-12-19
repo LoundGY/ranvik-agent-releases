@@ -1,15 +1,15 @@
 {
-  "version": "0.1.48",
-  "notes": "Если история чата не открылась, нажмите «Загрузить чат ещё раз». Агент перечитает сообщения на устройстве без повторной отправки запроса. Исправлена загрузка длинного вывода команд со специальными символами.",
-  "pub_date": "2026-12-16T21:12:48Z",
+  "version": "0.1.49",
+  "notes": "В боковой панели появился режим «Компьютер». Выберите модель и управляйте приложениями из компактной панели поверх окон. На Windows можно задать фразу активации и отвечать голосом на уточнения. Настройки микрофона и доступа находятся в разделе «Управление компьютером».",
+  "pub_date": "2026-12-19T19:07:56Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.48/Ranvik-Agent_0.1.48_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDIyWENCaWxiYUxhK0pSbGg3cnlsVUZHanZTV1NUc2d5U2pDcFhnQXNLcHlsOE0yb3dDVnNGZUhqNzV2Z2JZaExwTlZmS1FndWRTUkpHK3J3REo5ckFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDU1MzgwCWZpbGU6UmFudmlrLUFnZW50XzAuMS40OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjQ4CjQ4MVVFbWhxY0s3MEN2R2lWUG1vMTA0UzJuZGI5Mk8yYXV1OTV3NnNLaXRDREZ2aEhYd21Kc0FNaGFvbmxmOVFuOFQra003bDl5S3E0KzQ0K05WREJRPT0K"
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.49/Ranvik-Agent_0.1.49_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MC9teHpjQ0hLWWdmcmh2UjNsMysyNWh1QjFlOTFWZCtQdzdsazNyT1hIK2c3b2c5cjk1L0Z3REFTNkpDT0F2YTJTTG11QjJZTkdEYTMzM0dUclExU2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA3MTY0CWZpbGU6UmFudmlrLUFnZW50XzAuMS40OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjQ5CnNYbnhOMnRvZ0Qxc2tPN0pzclhXNlh6T1psOXFLK2VUVDFTOC9rUVR6clBROVN2RWxPeU5TWXdrTnUvK2JCVnlTRkJmYnZWQUg0Q2R4STZ4c2pBK0JnPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.48/Ranvik-Agent-0.1.48-macOS-Apple-Silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDA0eFdWRHR5Nm1zZm5ON0xNVHQxcWZ1SDduS3o2d0hsNWtoNythdjNGQ1FKQWJvb1ZRdE9VUXBEZFhrdFRFWDVjejFnZEJRMW1NYzc3eWZubkZQMmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDU1MzIzCWZpbGU6UmFudmlrLUFnZW50LTAuMS40OC1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNDgKNUEvb0lHMERjYzIxT0JQdzhvR1pxMjZlNlJybVdSei9QQmJSS0VGTGJPYlF5dzlib3Ura3lFNVRoSGFYV1dlVTh4Q1owTFNKc0VYajVoVk9ucXA4RGc9PQo="
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.49/Ranvik-Agent-0.1.49-macOS-Apple-Silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDNEUWpGb2w2SmtDWEdaUEFrQmhjc0xmWjF3S0dMbDM1QkVRZFM1T1h6OEprcjBZbVVZNWQ0bGc4cHFFUGlma2x1cTk4eDdmV0wrTVNoWHovUWMvbFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA3MDY2CWZpbGU6UmFudmlrLUFnZW50LTAuMS40OS1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNDkKaFFZVHNHcEdheFd0c1Rlb0xLalUzUHN1dmpFY1pNOGxkc1UrekVGSE9xZmVLWDBpalRkUGRBVzdqVHFVYzI4VGpWa2tnTlVpbUpHc2hwTFZjc3V3Q1E9PQo="
     }
   }
 }
