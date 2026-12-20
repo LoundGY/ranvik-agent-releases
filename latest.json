@@ -1,15 +1,15 @@
 {
-  "version": "0.1.57",
-  "notes": "Указатель Ranvik в режиме управления компьютером плавно движется к цели и отмечает её кольцом. На Windows и macOS он возвращается к аватару на панели, а при отмене задачи прекращает движение. На Mac улучшили выбор окна и ввод текста в TextEdit.",
-  "pub_date": "2026-12-20T15:44:18Z",
+  "version": "0.1.58",
+  "notes": "Ranvik теперь дожидается проверки аккаунта при запуске и защищает сессию при установке следующих обновлений. На Mac ускорили работу с кнопками в таких приложениях, как Калькулятор. На Windows ускорили поиск выбранной кнопки. В быстром режиме указатель лучше успевает за серией нажатий на обеих платформах.",
+  "pub_date": "2026-12-20T16:59:47Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.57/Ranvik-Agent_0.1.57_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MHh1MUZxcUZ4Zkl3VzlEd1Z1OTcrYmlNRkpxdkEzUVB4TjA0QWxzb0ozWkd6bjFZbHNVV3hkY1BPeDFLd2p6aWF0cjZmaXAyZTJPTVdvd1dOaWk5YVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgxNDQ2CWZpbGU6UmFudmlrLUFnZW50XzAuMS41N194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjU3CldkUTBjY2kzOXRheGZaVDFua0hhTzRXMDdwZVZnVWZPNUFqZ3phQkgxWXRscWcwL1ByUGpqQmZCSlEySDNNUkNCUEtYbE5rMTVDV2FrYTBVMCswbER3PT0K"
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.58/Ranvik-Agent_0.1.58_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MHhkaUxvQnA0dDhyM2xiQmhkRWJPSThSNmdwbmpWTFRkenFIWmw0bCtjb0NzRCszR0Q5cmFmRVpUdVh4ZjdORkpkNVdlVlZ0TnhkdW5KS1NCN1J1cHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg1OTU5CWZpbGU6UmFudmlrLUFnZW50XzAuMS41OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjU4CnZkd1Z0aVZRMWd0b1FCbzhzYThvaURkNmlndFlCc2NzOHhaVnh1WUpKWm91aHFYQmptTzErSUhuK0lSTE9EVHlUVmFmWWZyMEI5WWtjZ1NtVEtJdkRBPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.57/Ranvik-Agent-0.1.57-macOS-Apple-Silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDlYYmlsd1lIbXVob3pKYTRKZW1EMDIvQUU2cGxMQllmRlh3UnpROCt1RG0xd0c2U1JQTE9TajR4WHNlOGh1aWdWL0Z5WXVhcEd6eUlvNERoVkN6dkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgxNDE0CWZpbGU6UmFudmlrLUFnZW50LTAuMS41Ny1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNTcKd1NuY3ZLeVRVY3RhRHQ4YS84SDVYVnZBNXBFUkFUZUNQbnY2RWQyRWx1S3FuVjNuRUdHSVdKM0VOKy9iL1dYamRLVzlENE13ZWRWb3Zra015MkhyQlE9PQo="
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.58/Ranvik-Agent-0.1.58-macOS-Apple-Silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDRKTEptZXFnZFM2RU9RU2ovSmdIdUEzS0tDZE9rRWprNFkxUjhlMmxweGJ2eVRTUG9hM3NrWUl6SFpHcUlmQnczNlFrZnhTTFY4U2h1RUdFRFBka1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg1OTY4CWZpbGU6UmFudmlrLUFnZW50LTAuMS41OC1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNTgKR2JuNnZ0eCs0cDUxdUM2U2IweWFHUW45b0ZZYzJ2UFNOWU9paXI0N1dmZUg1OEtIclNwMlpGcEFBcDNJNFE0WDRtaTlPOTRXSXhrZjlVazFUNGxVQVE9PQo="
     }
   }
 }
