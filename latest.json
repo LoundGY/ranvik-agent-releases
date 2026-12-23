@@ -1,15 +1,15 @@
 {
-  "version": "0.1.64",
-  "notes": "3D-модели из чата теперь открываются справа, в рабочей области: можно крутить модель, менять размеры и сразу писать агенту, что поправить. Несколько моделей открываются вкладками, размеры на ползунках при переключении сохраняются. Количество треугольников показано слева вверху, прямо над моделью.",
-  "pub_date": "2026-12-23T17:00:43Z",
+  "version": "0.1.65",
+  "notes": "Обновления скачиваются в фоне с процентом загрузки, остаётся только перезапустить. Долгие ответы больше не обрываются: до 25 минут и переподключение после обрыва связи. У каждого чата своя модель, появились поиск по чатам (Ctrl+K), уведомления о готовом ответе и время ожидания.",
+  "pub_date": "2026-12-23T19:02:22Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.64/Ranvik-Agent_0.1.64_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MHpjMTAydU00aXJ1ck93WG5tOFNRbktMSTJCVVpKby9VN2p0SGFCdFFXa2JiMnNRMVFTdUpZc3Rua3M5NWdJV215ZVFqT2s3a253MnZta05oL25HTndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ0OTExCWZpbGU6UmFudmlrLUFnZW50XzAuMS42NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjY0CjBtZm9ybXRodTFpWlNUZ0dwNTljOHJiQzdVdGUwNDM0T2Y4WVZZV0FDOVdLNHd4aEIzSmN1ekc0RmJZSXVpQmtrZDJ1c0NSVlhPcjkrTjlyZmVQSkFBPT0K"
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.65/Ranvik-Agent_0.1.65_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDF2UFBrYWFtbXp0cUxxb2E1ZHZGQXV4Q1ZBblFPMFBaM2ZLa0xvNjlCWjNhbkdheTRWMjExbUdjU0JaSjFES1NCNlJJSFNJVDhKNFVwY3hQbzdERHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUwNTY4CWZpbGU6UmFudmlrLUFnZW50XzAuMS42NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjY1ClhNTHFLc1phYkJpelE5TVRlNEREcEw2MG16WGtLYUlhc2RBNHdCTmtTUXpnem0rMEhyRFpiWDI5V2I1QjNMMndTSWF0VWZBYjkrTGFXZGFJdVp1c0JnPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.64/Ranvik-Agent-0.1.64-macOS-Apple-Silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MCtLa09vMU50N3BmcXFQeFhBWDQ3aHp4RUFSNWFYdlVnRUI3L05uYVlFbDBmQktjaU8vV2dIRFZabE1UbEE3T0RGcmxod3VNbmVVNDZDNzlIOWlZZ2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ1MDM5CWZpbGU6UmFudmlrLUFnZW50LTAuMS42NC1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNjQKQ2dDMS8xdnRGa1NPelJwYUlyV0QyTTJLTlVDR1FOeU9rd2xMYnJEaUtMRjk1R1ovcEkrOHpTTXA4RmtBUkhSMWtGckVGQy9LQlJZQkxYWThiZUZ2Q1E9PQo="
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.65/Ranvik-Agent-0.1.65-macOS-Apple-Silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDRQdXdodG5rOUhyakNia0lBMGhOL1dzcjFXL1FDUWZEbjBFM3ROVG9zSng0ODl0U0gzWXArVWlXcUJRRDFRaVk3Y3BYZkd2c0hTVFVXWmhKRENHSkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUxMzQ5CWZpbGU6UmFudmlrLUFnZW50LTAuMS42NS1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNjUKeEE2dWhzMmkxMVFCam55ZVk3dGpvRVNoNXRSaTg1WUh3SG83dzZaZTNTMGIrT01uWUk1Vm5VWWtvN2ZxUWNLWFJqbXZTMEhSeUJvWnBlYXlOV2ZmQXc9PQo="
     }
   }
 }
