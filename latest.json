@@ -1,15 +1,15 @@
 {
-  "version": "0.1.61",
-  "notes": "В режиме «Компьютер» можно сказать «листни вниз», «ещё немного» или «вернись на предыдущую вкладку». Ranvik проверяет результат и не повторяет действие, если потерял подтверждение. Панель показывает текущую команду. При создании текстового файла можно задать имя. Существующие файлы сохранятся без изменений.",
-  "pub_date": "2026-12-21T16:05:11Z",
+  "version": "0.1.62",
+  "notes": "Ranvik теперь сам собирает точные 3D-детали для печати и анимированные 3D-сцены: их можно покрутить, разрезать, изменить ползунками и сохранить в 3MF, STL или GLB. В чате появились правка отправленного сообщения в новой ветке, просмотр и откат правок агента в файлах, команды через «/», упоминания через «@», схемы и формулы. Рядом с полем ввода видно заполнение контекста. В управлении компьютером добавлены клавиши, двойной и правый клик и лента шагов со снимками. Рискованные клавиши всегда требуют подтверждения.",
+  "pub_date": "2026-12-23T11:22:30Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.61/Ranvik-Agent_0.1.61_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MCt3TkVzbVB1WUxEY29Ua1Q1T3g4OXJhU0ZWWElScm9ZcTdsL25VSjU1SEFxa0hMVjF5aHRtOFVNRko4ckNIblRPTnBqMmZMYy84ZHBwdkJmZjdMaVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY5MDkzCWZpbGU6UmFudmlrLUFnZW50XzAuMS42MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjYxCkJXS2NkZ3pMYnB1N1h2WnYwOExiVE14LzNaVWNQZEs3Z3Y4WGV1OUF4Ni9TNjhpVkdlS1M2N2l3bzloOHBDTjgvRC9pRWk1b3pITTdIbEpoUVkwK0F3PT0K"
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.62/Ranvik-Agent_0.1.62_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDZPSG9xSmx0VlE3SjlzN3lENllLTWxuaHFSTkw4NmUzMXQ1UGswek5BaksrVFJiNHN2V2llRkVWRU83UTZkYk5TV3JPbGJjZWJTVUlOMkkvb2IxZ2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI0NjI1CWZpbGU6UmFudmlrLUFnZW50XzAuMS42Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjYyCjVjNTZuaUtXcWNxUmJuRzQ0VGJDeUdwckFkVFpSQjNpY2FHbm1pNHZYbUhzY2ZyTnVBUTh5dWFVU01vMllDL08xRXR2SEVIRG0vTnVHQnBQMDB1ckJnPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.61/Ranvik-Agent-0.1.61-macOS-Apple-Silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MHdTSklIZjVNM0ZuYUFwT3draXVqZnF5UjRTS3U1ZDlPOEVSTVI3QVRaeHdsZWFoOGdpaFQyMjFYejRnQndoeERDenJkU2xoMSt4c3JLQWV2aHkxUUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY5MDU0CWZpbGU6UmFudmlrLUFnZW50LTAuMS42MS1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNjEKVXQyeVlsbG1xVW5nZ0hMOE44UGdWMnMrRGc3VGRhMTkwbmJKd1JOM0Qva2ZFekQ2R1ptT3JlVkkrQ1ZEY1BZUG5TUWI1ZDN5bk03bnJaaWdzRWdnQmc9PQo="
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.62/Ranvik-Agent-0.1.62-macOS-Apple-Silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDQ2VlQ4UDVlSUZzWnV2NnhWR2t4Y2FkM3IrSHpPVFJreSt4VFBsTzBTT052TDN4ZmJZT1FCNDNSL1pzdzlaOWVmT2YwK1ZQYm1XZEkwSlRNUEVPaVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI0NzM1CWZpbGU6UmFudmlrLUFnZW50LTAuMS42Mi1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNjIKNzBvKy9LbDhwSStzbmF6N2JNUVR6cWxnaDdtLzdJMUJCTXdpQ0xjbU90Y0kxZUhack9DV2lVSU40UDhtZjZjNnpwZ20zZlRWdGNnRVlHWDFucE95QUE9PQo="
     }
   }
 }
