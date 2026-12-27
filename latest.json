@@ -1,15 +1,15 @@
 {
-  "version": "0.1.74",
-  "notes": "В «Настройках» появился раздел «Лимиты». Если вам выдали сброс, вы можете восстановить дневной лимит Agent до полуночи по Москве. Остаток токенов на сайте сохранится. Важные уведомления от команды Ranvik можно закрыть.",
-  "pub_date": "2026-12-27T16:48:39Z",
+  "version": "0.1.75",
+  "notes": "В «Расширениях» появились Claude SEO, Web Quality Skills и 11 навыков. В чате можно сохранять сценарии и предпочтения, сравнивать две модели и задавать порог расходов на задачу. Добавили мониторинг изменений сайта, мастерскую для таблиц и видеостудию.",
+  "pub_date": "2026-12-27T18:52:41Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.74/Ranvik-Agent_0.1.74_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MHdJY08xaWdDRDk4ODQ5K3NaT2xPVTIvL3RPV2N4QmtVSDNYNTRqYWNpUVQwNjgrdjY1eEhISkttZ3dKL2ZJL0pRWm9XeGV1RGloOW8rZXEvVW8xdUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg5NjMzCWZpbGU6UmFudmlrLUFnZW50XzAuMS43NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjc0Ckpac1Zoc3Bud1dTdWs2dnlOclFvYVlqS3g2WlFtaVZHcDlYenlERnhDYXRKckZDL1VvSkxqUHFpSFRaN1dFeVZYOG9wWmVaL2lGeER1SXczYTNwN0RRPT0K"
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.75/Ranvik-Agent_0.1.75_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDdDK3ZUWjhKNlJGZ1l4bDVidlhCcnVpdTRIdFp0aXpFc1J4WDdlekJselljZDBQdXJONnZ4V0NyckVKWk13ZW5wNUF6cEQxZ0o5K213bGQ2WVVLTmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk3MDUyCWZpbGU6UmFudmlrLUFnZW50XzAuMS43NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjc1CkZiWG82a0J6cHhLSGFIRUNDcUsxaW1HYllkMkhCRWRUZldTMEsxWTF0TTdVS24vNFlURFFjNTM3YlBxWDd0OVAzU0liWmt4MWRCanB5b2JZU3I4ekN3PT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.74/Ranvik-Agent-0.1.74-macOS-Apple-Silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MHc3M1J5WkZzM3RDOG9QUzBDTVU1L09yekNMTWpNalBaTmFLdGh6NUlZckVCTzRkUldTdjQxUDc2Skl5NVJYeFlyRXc0S3NSc05rMnVmZkpYeWV0TkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg5NzE2CWZpbGU6UmFudmlrLUFnZW50LTAuMS43NC1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNzQKT3dwdXpKOXRaRTJ3WVhFL2NkREgyTnpXdjRTZElnTGljNGZSaWlCTDVNblkyaTR3b3RVZWFNSnRXNGtJS01VKy8xRFJZbE93Nyt4M3lYUjhKdEZjRHc9PQo="
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.75/Ranvik-Agent-0.1.75-macOS-Apple-Silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDhnS2krZzFEOVdBdU9yRWh5ODgwLzE0NFZOY0dNL0xLcDRBNk1udDUyM29CL0R5V3cwZW5yWDJ1Sk1RQ0l4dFljZFlyL3RqRzdidFI4OWx3Ym1ZMFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk3MTY3CWZpbGU6UmFudmlrLUFnZW50LTAuMS43NS1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNzUKNm1ocEhFWEw2U1RkVFNRcGdzcGVlOE1CQVpDNmo0Y1pNQXpGTStJUC8wc2RVeGRaM1AwVU1kcjVLdnBxOTVocnZhaldCOVl4cEMxVXJCNUErYlc5REE9PQo="
     }
   }
 }
