@@ -1,15 +1,15 @@
 {
-  "version": "0.1.77",
-  "notes": "В рабочей области чата появился значок монитора для подключения браузера. По одноразовому коду можно дать Agent доступ к одной вкладке или разрешить работу в фоне. Повторный вход в расширение не нужен. Для подключения потребуется расширение Ranvik после публикации в Opera Add-ons.",
-  "pub_date": "2026-12-28T10:31:25Z",
+  "version": "0.1.78",
+  "notes": "Подключайте браузер прямо из чата без ввода кода. Можно вести до восьми чатов и работать с фоновыми вкладками при закрытой боковой панели. Для подключения нужно расширение Ranvik 0.1.4 из Opera Add-ons после его публикации.",
+  "pub_date": "2026-12-28T12:29:56Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.77/Ranvik-Agent_0.1.77_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDVFOHJBUHVrK240TjlmY0Z3QVM0WklRQXRza2NDNXh0c09xdzlUbGJWY0xidHIrQkw4dExyZC83OFR0Q0dUdlNuSk1jaUk3RDJFNjQ4Ynd2TjdnN1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUyMzg1CWZpbGU6UmFudmlrLUFnZW50XzAuMS43N194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjc3Cml6YVZCSVg2MTY3dFpZVGYxRXJKNjNocG1WWEtRQ2RPZVFPVThTdXJyb0hNWS83dUlsa2w3MnZTZ01PaUM1b3llTFZySGtWYTE1UXZXQ3JldEM2UENBPT0K"
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.78/Ranvik-Agent_0.1.78_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDlRN1VBek9BcGJBWVZ3bGszZmZRbmxMWm5xZERrNUhRU0dwTkJaNHJuYml5cGJXOEluQU5KSnBrT25xRGF6citWWElpaTFNQUhvWnhXenpySWN0V0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYwOTg2CWZpbGU6UmFudmlrLUFnZW50XzAuMS43OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjc4CnN1NnRWbGRVSWFablFvaC9ETC9jVnJDRGVuRmw1Mm8wZnZoU1ZwUGxpOEJENDkvTm5jY1VuYnlQcWxENTQxSFJRV2l2Z09yYXFEMlhORzRMcXY1d0FnPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.77/Ranvik-Agent-0.1.77-macOS-Apple-Silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDJScnczMzFQYnQrT1ZiVlFZcWRwYktmUlpZRUJuWHNPblM2SGhCcHQ3U0ZRZDVLNzNDbW5ZUmNJNlVJOXVmZ1dGVFBtMTY1K1QycnRRd05NcHhvaGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUyNTc4CWZpbGU6UmFudmlrLUFnZW50LTAuMS43Ny1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNzcKOVAxQTNlenp1cC93Y0R0MHUrVmpybDBZOEVqRmlCSlJ2cmpPeTVDNWFqMDRmaGdOMmtWSzQ3emRTTkwvYmZ2bDVXS2RvWEt6S1dXUUpxZkFubEFvQVE9PQo="
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.78/Ranvik-Agent-0.1.78-macOS-Apple-Silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDBZNnZpQWtwbldTczBUbHMyTlcrc00wQTVLc3VleXFpWnJFZFJSVVNIREZUTWRqcUM2NG1iYTk4b29GVzI5N3NKQjBuT3VuNTlyb0JRWXhySVNYbndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYwOTA2CWZpbGU6UmFudmlrLUFnZW50LTAuMS43OC1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNzgKU24rZU1yUVFKdmlQenRoR1pKWEszem02citMRzNLaHlXZkd1dmlsT3Jyc0ZNazZpWWp6Sko3MGF5ek16eVl1WDlzeW4wQmhkUnN6ZmRvRlNYNHZDRGc9PQo="
     }
   }
 }
