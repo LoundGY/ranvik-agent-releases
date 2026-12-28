@@ -1,15 +1,15 @@
 {
-  "version": "0.1.79",
-  "notes": "Ranvik запоминает выбранный браузер после успешного подключения и подключает его в других чатах, когда он нужен для задачи. В настройках видны четыре браузера и подсказки для проверки связи. Требуется совместимая версия расширения из Opera Add-ons после её публикации.",
-  "pub_date": "2026-12-28T14:22:47Z",
+  "version": "0.1.80",
+  "notes": "Подключить браузер и проверить связь с расширением теперь можно прямо в настройках, даже если чатов ещё нет. После успешной проверки Ranvik запомнит выбранный браузер и подключится к нему, когда он понадобится для задачи. Требуется совместимая версия расширения из Opera Add-ons после публикации.",
+  "pub_date": "2026-12-28T16:33:56Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.79/Ranvik-Agent_0.1.79_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MHlOR0liWW1UUklPM0l3VmppUmd1azZiRHVGM2hWb3V2Q01zUHB3UEZNelBsazZ4NFpZREdraW05NWM3RU5IMGZwU0tTRWpMS2k5UFdBZ0RmeXpzdWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY3Mzg1CWZpbGU6UmFudmlrLUFnZW50XzAuMS43OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjc5Cm54cks5eG5NUFZpc1VzRDR4d0JLVDlLeUF5UGJwT2ZJdlluU0ZGTStDUHJRZllmUEpLUXFFS3dhemJYRFkxNTZ2MjIzK2N3N3NhOXorWEtWWkNXd0JRPT0K"
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.80/Ranvik-Agent_0.1.80_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDNST3BITkxqck16UElZd2NiOTV0RWp5YThNUDVXeVpxSDhxKzVyd1NRNHpnNktIUktGMStFK1lNYzQwTnF0YzBiRzgxenp4aUt4RG5TUUd0elZ3Y2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDc1MTQ3CWZpbGU6UmFudmlrLUFnZW50XzAuMS44MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjgwCnlCaGFubVIzRWhuaVFvQmI3VWRlbzJkYnZkUUZxMmRON3BNbUpPbUhIdTRhY3I2Y084b3hSQ1VLRHNSRm1qMjE3TDV2dk4raUJHRkxpL3RKYzlISUFRPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.79/Ranvik-Agent-0.1.79-macOS-Apple-Silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MC9wVm5kc2VMY3FmNGtCdGNpdzl3QXdzcXJvTk14MUgrRnpVNjBXYjU0ZERnNWdMbHM3ZkQyVDQxMTdLUzZLaVNKVDZEZXFMUVRSOFJBYlpyNjR4VkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY3NDYxCWZpbGU6UmFudmlrLUFnZW50LTAuMS43OS1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNzkKZmdqMGdVQzk4d3N3VnJoTEtOT0Y3VzlHeWtjWDNmSUxFaHN6cGdSc2doc0s0MzZGUXh0bXR5WDAzdVhoSDVCZnFEU1hzdjBhNXo3UzZwZ2VTNGFuQmc9PQo="
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.80/Ranvik-Agent-0.1.80-macOS-Apple-Silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDFsUkVmSmpqNGVYOUFkZTBYRzZIMkZ3QnJ4M093b2lZMW1LU2txVHAzMkM0MzdoQmtVWkdvSkRONitPdmZ5eE8zY3IxYjBqWEpCa2FlZ1VvTlNNNVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDc1MTU0CWZpbGU6UmFudmlrLUFnZW50LTAuMS44MC1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuODAKbGdIT2lnQlVYS0VOOTR5S2FuTGFRL2FYRmFTNnYrSk51RXlmcVM0TktZQlJ3N3hjd2dRY1ZGNzVmV0FDSmVOUjBBZC9BSTFSb2FrYjR5QkcvSWRIQ3c9PQo="
     }
   }
 }
