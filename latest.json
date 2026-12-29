@@ -1,15 +1,15 @@
 {
-  "version": "0.1.81",
-  "notes": "До входа в аккаунт кнопка обновления теперь находится рядом с кнопкой входа. Правый клик по пустому месту в чате больше не открывает меню браузера. Меню файлов и команды для работы с текстом остались на месте.",
-  "pub_date": "2026-12-28T21:29:57Z",
+  "version": "0.1.82",
+  "notes": "Добавили поддержку расширения из Chrome Web Store. После перезагрузки интерфейса Ranvik Agent снова показывает уже скачанное обновление. Улучшили повторную проверку и сообщения об ошибках.",
+  "pub_date": "2026-12-29T08:46:09Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.81/Ranvik-Agent_0.1.81_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MHhxeU0wODNFSlowV0doRFJtbzRFaWRoTVJIa3hSRjVrSkQvUUZSaU02eDYvdDk3QVBnQ09WR3ZuUm5ZaHpIQzN4RWJHTFNEc1RNRFNtb3F4eUdsandFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDkzMDE0CWZpbGU6UmFudmlrLUFnZW50XzAuMS44MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjgxClVvQitFRmFmSmZXSmdXS29YVU42OExUUXpOS01aZXlSQlkweE9Nc1JlejFUZVFDN3BKeFUxMVFvR281NFUwNmtPM1VXTWM2UzFmV0R1S0JsZjF1WEFBPT0K"
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.82/Ranvik-Agent_0.1.82_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDBvQWowY0ZzMDMwa1BURDRhNlpiR092SE1NMmd4cWVSeHZkRm81OVFtODh1Vm1mcmljQ25jc0FEeGd4ODJLcEFqTnRPVm96MkphZXJNV1RwekMvRFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTMzNzgwCWZpbGU6UmFudmlrLUFnZW50XzAuMS44Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjgyCkVsMHpybVpmbEVwVzFmOFdpN1NEREVTdXowc0xCNlIwei9GVmtkZGsyZUdkeWYwdXlvWHF6dFlnNjVBRHk5MnVsa1RndTEwOCtlNnp3RGFOU3dkU0JBPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.81/Ranvik-Agent-0.1.81-macOS-Apple-Silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDJId0dnNlNUWVBrUlpOcVk5bng3cFRudk9OSnAyeDAvdE5PdmNQQ0lTWEhhSlBhU3JYYURFQzc5T0NzL2t2ai9VTUExbGlaKzQ4UHNEeGtBc1VFT1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDkzMTE3CWZpbGU6UmFudmlrLUFnZW50LTAuMS44MS1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuODEKUWpHenYxTElPY2hMZGg2UGM1ODVxVlBLWUxSVVF5T3I1ZFRVWW5uUEdHSXVQamRXTjAwRmtyZUcyQWJDUkw0NXBaZEFIU3o5bkQ3c1gzeEVrWU5kRGc9PQo="
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.82/Ranvik-Agent-0.1.82-macOS-Apple-Silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MC9JNGN2cHBNU0JTMXBMSzczeHhFYmNDVEt5T0pvUnFwK2dONDAzRHBJM0IvYi9Bc0U5VSt0WWMwaEVlaW1oaG03aUJlZXkrRjV0NUlTU1MxRkp5YUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTMzNzAyCWZpbGU6UmFudmlrLUFnZW50LTAuMS44Mi1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuODIKYTVhNTBKSDhxNmxhazd3U2RJMHN4VWhjQkZzdzhsWTNnT3ltTHowNkZvV2pvR3ltS0swQk9ERU82RFFiWldEbU9VRVJnMSs4M1h3aXl4YjVhTDNWQWc9PQo="
     }
   }
 }
