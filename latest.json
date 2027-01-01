@@ -1,15 +1,15 @@
 {
-  "version": "0.1.87",
-  "notes": "Подтвердите телефон один раз. После перезапуска или обновления Ranvik Agent подключение восстановится автоматически. Смена модели и счёта больше не отключает телефон. Отозвать доступ можно в разделе «Настройки → Подключения» или на телефоне.",
-  "pub_date": "2026-12-30T10:17:30Z",
+  "version": "0.1.88",
+  "notes": "Исправили обрыв длительных команд при истечении локальной сессии. В длинных чатах теперь можно продолжить работу после прерванной команды. Агент сокращает контекст для модели, сохраняя историю чата. Команды с неизвестным результатом автоматически не повторяются.",
+  "pub_date": "2027-01-01T14:23:11Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.87/Ranvik-Agent_0.1.87_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MCt3Zi9nR29QU2hDMFFqUEE1RFIwYkI2aGhUZWc2YVJiVzUvZitTQ3dlZ1BTQyszcTF5N0FZZUx4M1ZKbWt3KzNDeU81RVNkbzQrWWZlRSt5T0t0NWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI1NTgyCWZpbGU6UmFudmlrLUFnZW50XzAuMS44N194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjg3CjFkN2QvS2o0K2IzVmw1RldpMFIzakhzZlRrWnVDNGJGUE9HOFg2Z0Fid0Q2ZSs1Y1pkTlk5aWVmWldJNitoRCtpbk5VQmRtbEgrKzM4Ry9wN3RPS0JBPT0K"
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.88/Ranvik-Agent_0.1.88_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MC9uNStFRGUyWkkxVXRPbFd0VDJ5dGFLV1J2UjcwekwxVEZia3lSVkdlOVpsYndGUVN4R1UrOURqbThxakJRdmU5REtmd1N4U01vNVp3a1M0WlJmQ1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODEzMDAzCWZpbGU6UmFudmlrLUFnZW50XzAuMS44OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjg4CjhtL3dFckZyZWpON09HbUFQRDBBdnlnejhQb3NQWXZuR2dZZ3doWU1WMlFBaXdJZzM3alRVN2pQdUJLZllCVHhYbEpNV0paRFFGVVA2U2dIQkxmZUFRPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.87/Ranvik-Agent-0.1.87-macOS-Apple-Silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MC9Hbm56ZzNyQXNqNHROUlFGSEo1dTF5TkIvQWprVWNrWG9lUnFFTXpFdmJoa3lzTnppY29FbjhFZHVoWHBsQTgwd2dMWWZTUGxaRDhibDF1QmJOOXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI1NjY3CWZpbGU6UmFudmlrLUFnZW50LTAuMS44Ny1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuODcKbXNSL0txYzZGRmhXcmZiMGRUdmtHSkhqVk5zQnZpd1FHMlJETmFROS8rZGtHZXFEa3hMVjNyZUNOZ2ltY3RnRWFaUGN4aGJrQmVYOXR2MS91S1NVREE9PQo="
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.88/Ranvik-Agent-0.1.88-macOS-Apple-Silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDI4c01yTnR0ZFZhd2lzOG9YWUs4R0x4SkZOR1dhbFRVYmJ4ZEsyTVhSNnZsNEVtMGZSQnZmOG9VUkRiVmR1b1I1OHY1MzFFWXdrbHdLRWVmQ1g2NXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODEzMDQwCWZpbGU6UmFudmlrLUFnZW50LTAuMS44OC1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuODgKTVk4T0lZLzhLejRFaGlEejN5OUhJT0xQT1c0U3pTU3F4cUFFY2huUytFZjhYdGN0NTlEaXJtUUdsdmNxWXNzUFozRHFpQzhqYlExZGtGQmVLdm1UQmc9PQo="
     }
   }
 }
