@@ -1,15 +1,15 @@
 {
-  "version": "0.1.88",
-  "notes": "Исправили обрыв длительных команд при истечении локальной сессии. В длинных чатах теперь можно продолжить работу после прерванной команды. Агент сокращает контекст для модели, сохраняя историю чата. Команды с неизвестным результатом автоматически не повторяются.",
-  "pub_date": "2027-01-01T14:23:11Z",
+  "version": "0.1.89",
+  "notes": "В «Артефактах» появились сетка, список и поиск по всей библиотеке. Агент умеет считать данные таблиц на компьютере и восстанавливать независимые шаги после обрыва связи. В управление компьютером добавили быстрые действия и смену модели. Из расширения Ranvik 0.1.13 можно передать в приложение черновик с файлами.",
+  "pub_date": "2027-01-02T11:05:28Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.88/Ranvik-Agent_0.1.88_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MC9uNStFRGUyWkkxVXRPbFd0VDJ5dGFLV1J2UjcwekwxVEZia3lSVkdlOVpsYndGUVN4R1UrOURqbThxakJRdmU5REtmd1N4U01vNVp3a1M0WlJmQ1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODEzMDAzCWZpbGU6UmFudmlrLUFnZW50XzAuMS44OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjg4CjhtL3dFckZyZWpON09HbUFQRDBBdnlnejhQb3NQWXZuR2dZZ3doWU1WMlFBaXdJZzM3alRVN2pQdUJLZllCVHhYbEpNV0paRFFGVVA2U2dIQkxmZUFRPT0K"
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.89/Ranvik-Agent_0.1.89_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDdFV0o2cXZaVEw2Y2JiZDIyNUJHb0VBRUlNbTd3VVZCZ3lvb2RNY3pGODh6bk1aM0xzMzVCMkZQYnBFZksvRTg1ZDlaOXhQZUZWcG5HMDArQ0U1WFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODg1MDcwCWZpbGU6UmFudmlrLUFnZW50XzAuMS44OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjg5CnkxbFpxemdTMURERDNsY3lGQmtKb21SMEZPZGF6QU1rcEJBc3hZVFFDdy9SZVVoT3lWaWdXeER3cER6bUlHblZMS24vYTY0VUlpVElzdXhNNC9FOEN3PT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.88/Ranvik-Agent-0.1.88-macOS-Apple-Silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDI4c01yTnR0ZFZhd2lzOG9YWUs4R0x4SkZOR1dhbFRVYmJ4ZEsyTVhSNnZsNEVtMGZSQnZmOG9VUkRiVmR1b1I1OHY1MzFFWXdrbHdLRWVmQ1g2NXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODEzMDQwCWZpbGU6UmFudmlrLUFnZW50LTAuMS44OC1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuODgKTVk4T0lZLzhLejRFaGlEejN5OUhJT0xQT1c0U3pTU3F4cUFFY2huUytFZjhYdGN0NTlEaXJtUUdsdmNxWXNzUFozRHFpQzhqYlExZGtGQmVLdm1UQmc9PQo="
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.89/Ranvik-Agent-0.1.89-macOS-Apple-Silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MC9FYVNVMWMyWEt6RnZWZ2g2WVd6WGJjNjUxYWQzU0FtMFRZaGc3SkJkaVlWR0poUGt0OTdhRjZpeDJnZHI5ZVF1eWl5MkUwM1J3RXdIQXVVTWxxc3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODg1MDAzCWZpbGU6UmFudmlrLUFnZW50LTAuMS44OS1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuODkKZlp6VlhSNnBnMlVLSTVjaGZKQzIvY0J1YktJZzcvYXBPclRVRmJNenNDdFN3TFB2V3hUZTZ2K3RnaWlvSmVYdG5uRVJydCtudVIzMWhrZFM0d1pOQlE9PQo="
     }
   }
 }
