@@ -1,15 +1,15 @@
 {
-  "version": "0.1.90",
-  "notes": "В голосовом управлении можно выбрать одну из двух предложенных вкладок по названию или сказать «первую» или «вторую». Если агент предложил Яндекс Почту и Gmail, для Gmail достаточно сказать «Гугл». Исправили сбой при запуске микрофона и добавили повторные попытки, если после выключения устройство ещё занято.",
-  "pub_date": "2027-01-02T12:40:33Z",
+  "version": "0.1.91",
+  "notes": "Теперь «Компьютер» открывает круглый виджет поверх окон. Пока агент выполняет голосовую задачу, можно продолжать переписку в чате. Нажмите на микрофон, чтобы приостановить или возобновить запись. Задача продолжится, а вопрос агента останется на экране.",
+  "pub_date": "2027-01-02T13:37:44Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.90/Ranvik-Agent_0.1.90_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDNWeTZKc2w2TUljcWIrQkxxdFg5RTMyT3Nzd1ZUcjdldnFVUTlKVGg3eUd1a0RFaGpXNmllQ0h4NFMzay9iaEd4cGRTOW1TY3pLYjdjcmViRlZxREE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODkzMjg2CWZpbGU6UmFudmlrLUFnZW50XzAuMS45MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjkwCnRsSW9ma1AxNkdTU2YzaDRRK2pnZnRNTlM1ajdkUWQwOWRRUWE5YTE2T055S3RvTkZhSGc2WlZRL3BQS0Vsd2hYOXdjSVZFNmlZUnlVL091MWVER0NBPT0K"
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.91/Ranvik-Agent_0.1.91_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MDE5UVRnQmVobTNZa2RLZDc3ckxFTEFGOGlzN2VPd1VlM3pPc1lFTm9xSEJWOUZaOTE0VzdPdnp6ZVk4andkQm12MWh5a3NoNml1NkhHYS93cHMvaWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODk2NDk3CWZpbGU6UmFudmlrLUFnZW50XzAuMS45MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjkxCnpYeFlBcGdGdE0zRFdja0pETzNrbjNLVFFZMTVyakRIMkxXUGlzMWE2eUthSEZWcHA4VDJLaGdib0NoMUt6WS9ZSjBmRGNyMzRPam5pcWJSbUNYdkJRPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.90/Ranvik-Agent-0.1.90-macOS-Apple-Silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MHpDZFl5a2gxK2UrdmhlT2hWejZkTDArK1lUN29SWmNPajlOVUd2YUpFeUs3dUxKZ3VSR3lBaTJnQy9DVkdMK1FJd0hYVVdJOS9wVllwNUVjajJnVFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODkzMjQwCWZpbGU6UmFudmlrLUFnZW50LTAuMS45MC1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuOTAKWURpaXBzMUpXbkk4VWsvUHdFcXFSK3BhVkczeFNNOEN1ZURFM0s3ZFRxREN3ZzcyRWM0bE5yWnNFU2k4dEExL3pDYllSam9ncjE1ZnUya1g1aFdnRGc9PQo="
+      "url": "https://github.com/LoundGY/ranvik-agent-releases/releases/download/v0.1.91/Ranvik-Agent-0.1.91-macOS-Apple-Silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTGxjK01pejh0MCtESWtqUzg4dE1jN2JCcHZhYzQ0OGtUZ2poeWNIOFBHOUpFY0FScVp1TXE2Y1J0QlljL21sR3pLUXdqb21lMkRJVVJXcXcyUmZvUE5Eckx0S0FCeUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODk2MjU4CWZpbGU6UmFudmlrLUFnZW50LTAuMS45MS1tYWNPUy1BcHBsZS1TaWxpY29uLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuOTEKRGJhS0RiM3BsRVl5SldOUzdQUlJiTTZ3OWFoNk5EVGR4VmFTS3BBS2hOUThoOWF0K0I0eExnSE8ySHN3UXFMUEVVREFDL0FKcGFFOC9vZDVXeVhpRFE9PQo="
     }
   }
 }
